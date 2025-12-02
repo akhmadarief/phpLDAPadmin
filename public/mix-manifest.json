@@ -1,0 +1,21 @@
+{
+    "/js/app.js": "/js/app.js",
+    "/js/manifest.js": "/js/manifest.js",
+    "/css/app.css": "/css/app.css",
+    "/fonts/vendor/@fortawesome/fontawesome-free/webfa-solid-900.woff2?2463b90d9a316e4e5294e6706b6a7a72": "/fonts/vendor/@fortawesome/fontawesome-free/webfa-solid-900.woff2?2463b90d9a316e4e5294e6706b6a7a72",
+    "/fonts/vendor/@fortawesome/fontawesome-free/webfa-solid-900.ttf?2582b0e4bcf85eceead0de3fd9035c90": "/fonts/vendor/@fortawesome/fontawesome-free/webfa-solid-900.ttf?2582b0e4bcf85eceead0de3fd9035c90",
+    "/fonts/vendor/@fortawesome/fontawesome-free/webfa-brands-400.woff2?c210719e60948b211a1260f79812efe5": "/fonts/vendor/@fortawesome/fontawesome-free/webfa-brands-400.woff2?c210719e60948b211a1260f79812efe5",
+    "/fonts/vendor/@fortawesome/fontawesome-free/webfa-brands-400.ttf?1815e00441357e01619e5793e1caa78a": "/fonts/vendor/@fortawesome/fontawesome-free/webfa-brands-400.ttf?1815e00441357e01619e5793e1caa78a",
+    "/fonts/vendor/pe7-icon/dist/Pe-icon-7-stroke.eot?1d449ea50ab8389ee0789989bf9e6ac0": "/fonts/vendor/pe7-icon/dist/Pe-icon-7-stroke.eot?1d449ea50ab8389ee0789989bf9e6ac0",
+    "/fonts/vendor/pe7-icon/dist/Pe-icon-7-stroke.woff?11f7c073b050d62afb3341032ab11729": "/fonts/vendor/pe7-icon/dist/Pe-icon-7-stroke.woff?11f7c073b050d62afb3341032ab11729",
+    "/fonts/vendor/pe7-icon/dist/Pe-icon-7-stroke.ttf?7233a7aee250f9b77fba5f735143ad39": "/fonts/vendor/pe7-icon/dist/Pe-icon-7-stroke.ttf?7233a7aee250f9b77fba5f735143ad39",
+    "/fonts/vendor/pe7-icon/dist/Pe-icon-7-stroke.svg?09c6a96523589cb917992cb7b94e2621": "/fonts/vendor/pe7-icon/dist/Pe-icon-7-stroke.svg?09c6a96523589cb917992cb7b94e2621",
+    "/images/vendor/jquery.fancytree/dist/skin-xp/vline.gif?96c6eb3cb6e4b07ed7e9b7b3edb75652": "/images/vendor/jquery.fancytree/dist/skin-xp/vline.gif?96c6eb3cb6e4b07ed7e9b7b3edb75652",
+    "/images/vendor/jquery.fancytree/dist/skin-xp/icons.gif?46bf5387fee1cd9139de0c69872e55e4": "/images/vendor/jquery.fancytree/dist/skin-xp/icons.gif?46bf5387fee1cd9139de0c69872e55e4",
+    "/images/vendor/jquery.fancytree/dist/skin-xp/loading.gif?0c1383814cd1b0800f166224c869df69": "/images/vendor/jquery.fancytree/dist/skin-xp/loading.gif?0c1383814cd1b0800f166224c869df69",
+    "/images/vendor/jquery.fancytree/dist/skin-xp/icons-rtl.gif?e4c822a364bf9a14938cf0e6d979aa71": "/images/vendor/jquery.fancytree/dist/skin-xp/icons-rtl.gif?e4c822a364bf9a14938cf0e6d979aa71",
+    "/images/vendor/jquery.fancytree/dist/skin-xp/vline-rtl.gif?deec898a3a5fb397757d04d0ca8ee668": "/images/vendor/jquery.fancytree/dist/skin-xp/vline-rtl.gif?deec898a3a5fb397757d04d0ca8ee668",
+    "/fonts/vendor/bootstrap-icons/bootstrap-icons.woff2?92ea18a81d737146ff044ddb52010366": "/fonts/vendor/bootstrap-icons/bootstrap-icons.woff2?92ea18a81d737146ff044ddb52010366",
+    "/fonts/vendor/bootstrap-icons/bootstrap-icons.woff?1295669cd4e305c97f2cfc16d56614b8": "/fonts/vendor/bootstrap-icons/bootstrap-icons.woff?1295669cd4e305c97f2cfc16d56614b8",
+    "/js/vendor.js": "/js/vendor.js"
+}
